@@ -1,0 +1,27 @@
+Licensing
+=========
+
+This repository uses two licenses.
+
+1. Documentation (all Markdown files, templates and text in docs/ and templates/,
+   plus README, CONTRIBUTING and AI_DISCLOSURE):
+   Creative Commons Attribution 4.0 International (CC BY 4.0).
+   Full text: LICENSE-CC-BY-4.0.txt
+   https://creativecommons.org/licenses/by/4.0/
+
+   You may share and adapt the material for any purpose, including commercial
+   use, as long as you give appropriate credit to Lockin Holdings, link to the
+   license, and say if you changed it.
+
+2. Code and scripts (any file under scripts/ or tools/, and any code snippets
+   marked as code in the docs, unless a file says otherwise):
+   MIT License.
+   Full text: LICENSE-MIT
+
+   You may use, copy, modify and distribute the code, including commercially,
+   as long as the copyright notice and license text stay with it.
+
+Third-party tools named in this playbook keep their own licenses. Check each
+tool's license and commercial-use terms before you publish anything made with it.
+
+SPDX summary: CC-BY-4.0 (docs) AND MIT (code)
